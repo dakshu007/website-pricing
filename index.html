@@ -5,658 +5,402 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Website & online store pricing | Dakshesh B, web developer</title>
 <meta name="description" content="Free demo first, pay only if you like it. Business websites from ₹12,000 and online stores from ₹45,000, built by Dakshesh B for local businesses in Coimbatore and Bangalore.">
-<meta property="og:title" content="Free demo first. Pay only if you like it. | Dakshesh B">
-<meta property="og:description" content="Business websites from ₹12,000. Online stores from ₹45,000. Real Google results for local businesses, and you own everything.">
+<meta property="og:title" content="Websites that bring local businesses customers | Dakshesh B">
+<meta property="og:description" content="Free demo first. You only pay if you like it. Business websites from ₹12,000, online stores from ₹45,000.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://dakshu007.github.io/website-pricing/assets/jp-fitness-desktop.webp">
-<meta name="theme-color" content="#F3F5F8">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
-<link rel="apple-touch-icon" href="assets/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --deep:#0B2557;
-  --deep-2:#14336F;
-  --mist:#DCE9F7;
-  --mist-2:#C6DBF1;
-  --paper:#F3F5F8;
-  --ink:#0C1D3D;
-  --muted:#51607C;
-  --faint:#8090AA;
-  --line:#DDE3EC;
-  --ice:#9FD3FF;
-  --wa:#25D366;
-  --font:"Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --wrap:1200px;
-  --r-lg:28px;
-  --r-md:20px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block;height:auto}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--ice);outline-offset:3px;border-radius:8px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-h1,h2,h3{margin:0;font-weight:400;letter-spacing:-0.035em;line-height:1.05}
-p{margin:0}
-
-.pill-btn{display:inline-flex;align-items:center;gap:.55rem;font:500 .98rem/1 var(--font);text-decoration:none;padding:.95rem 1.35rem;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:background .15s,border-color .15s,color .15s;white-space:nowrap}
-.pill-btn svg{width:18px;height:18px;flex:none}
-.pb-deep{background:var(--deep);color:#fff}
-.pb-deep:hover{background:var(--deep-2)}
-.pb-white{background:#fff;color:var(--deep)}
-.pb-white:hover{background:var(--mist)}
-.pb-outline{border-color:var(--deep);color:var(--deep);background:transparent}
-.pb-outline:hover{background:var(--deep);color:#fff}
-.pb-ghost{border-color:rgba(255,255,255,.4);color:#fff;background:transparent}
-.pb-ghost:hover{border-color:#fff}
-.round{width:48px;height:48px;border-radius:50%;display:inline-grid;place-items:center;background:#fff;color:var(--deep);text-decoration:none;flex:none;transition:transform .2s}
-.round:hover{transform:rotate(45deg)}
-.round svg{width:20px;height:20px}
-.wa-dot{width:9px;height:9px;border-radius:50%;background:var(--wa);display:inline-block}
-
-.top{padding:16px 0 0}
-.hero{position:relative;border-radius:var(--r-lg);overflow:hidden;color:#fff;
-  background:
-   radial-gradient(70% 90% at 85% 20%, rgba(159,211,255,.35), transparent 60%),
-   radial-gradient(60% 70% at 10% 100%, rgba(46,111,214,.45), transparent 60%),
-   linear-gradient(160deg,#16408F 0%,#0B2557 55%,#081B42 100%);
-  min-height:680px;display:flex;flex-direction:column}
-.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:20px 28px;position:relative;z-index:3}
-.nav-l,.nav-r{display:flex;gap:26px;align-items:center}
-.nav-r{justify-content:flex-end}
-.nav a.lk{color:rgba(255,255,255,.82);text-decoration:none;font-size:.93rem}
-.nav a.lk:hover{color:#fff}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:500;font-size:1.15rem;letter-spacing:-.02em}
-.brand img{width:34px;height:34px}
-.nav .pill-btn{padding:.65rem 1.05rem;font-size:.9rem}
-.hero-body{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;padding:30px 48px 48px;flex:1}
-.rating{display:inline-flex;align-items:center;gap:10px;font-size:.9rem;color:rgba(255,255,255,.88)}
-.stars{display:flex;gap:2px}
-.stars svg{width:15px;height:15px;color:#fff}
-.rating a{color:inherit;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.5)}
-.hero h1{font-size:clamp(2.6rem,5.2vw,4.6rem);margin-top:22px}
-.hero-notes{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:auto;padding-top:48px;max-width:560px}
-.hero-notes p{font-size:.92rem;color:rgba(255,255,255,.78);line-height:1.5}
-.hero-cta{display:flex;align-items:center;gap:12px;margin-top:28px;flex-wrap:wrap}
-.hero-left{display:flex;flex-direction:column}
-.stack{position:relative;min-height:440px}
-.shot{position:absolute;border-radius:14px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.18);background:#0B0B0B}
-.shot .bar{height:22px;background:rgba(255,255,255,.92);display:flex;align-items:center;gap:5px;padding:0 9px}
-.shot .bar i{width:7px;height:7px;border-radius:50%;background:#CBD5E1;display:block}
-.shot .bar span{margin-left:8px;font-size:.66rem;color:#5B6B85}
-.s1{width:84%;right:-4%;top:0;transform:rotate(2.5deg)}
-.s2{width:78%;left:0;top:34%;transform:rotate(-3deg)}
-.s3{width:26%;right:6%;bottom:-6%;border-radius:22px;border:5px solid #0C1D3D;transform:rotate(4deg)}
-.glass{position:absolute;left:4%;bottom:2%;z-index:2;background:rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:14px 18px;color:#fff;min-width:230px}
-.glass small{display:block;font-size:.74rem;color:rgba(255,255,255,.8)}
-.glass .n{display:flex;gap:22px;margin-top:6px}
-.glass b{display:block;font-size:1.6rem;font-weight:500;letter-spacing:-.03em;line-height:1}
-.glass span{font-size:.75rem;color:rgba(255,255,255,.8)}
-
-.story{background:var(--mist);border-radius:var(--r-lg);margin-top:16px;padding:clamp(48px,7vw,96px) clamp(24px,6vw,80px)}
-.story .kicker{font-size:.88rem;color:var(--muted)}
-.story h2{font-size:clamp(2rem,5vw,4.1rem);line-height:1.14;margin-top:20px;max-width:20ch;color:var(--deep);font-weight:300;letter-spacing:-.035em}
-.ip{display:inline-block;vertical-align:middle;height:.92em;border-radius:999px;overflow:hidden;margin:0 .12em;position:relative;top:-.06em;box-shadow:0 0 0 2px rgba(255,255,255,.6)}
-.ip img{width:100%;height:100%;object-fit:cover}
-.ip.w1{width:2.4em}.ip.w2{width:1.7em}.ip.w3{width:2.6em}
-.story-cta{display:flex;gap:12px;margin-top:40px;flex-wrap:wrap}
-
-.stat{margin-top:16px;background:var(--deep);border-radius:var(--r-lg);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;padding:clamp(32px,5vw,64px)}
-.stat h2{font-size:clamp(1.6rem,2.6vw,2.2rem);max-width:16ch;letter-spacing:-.03em}
-.big{display:flex;align-items:flex-end;gap:10px;margin-top:40px}
-.big b{font-size:clamp(5rem,11vw,8.5rem);font-weight:300;letter-spacing:-.06em;line-height:.85}
-.big svg{width:clamp(44px,6vw,70px);height:auto;color:var(--ice);margin-bottom:8px}
-.stat .lbl{color:rgba(255,255,255,.7);margin-top:10px}
-.stat .fine{color:rgba(255,255,255,.7);font-size:.92rem;margin-top:34px;max-width:42ch}
-.stat .pill-btn{margin-top:22px}
-.meter{background:var(--mist-2);border-radius:var(--r-md);padding:26px;color:var(--ink);display:flex;flex-direction:column;gap:6px;align-self:start}
-.meter-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.86rem;color:var(--muted);flex-wrap:wrap}
-.meter-top b{color:var(--ink);font-weight:500;display:flex;align-items:center;gap:8px}
-.meter-top b i{width:8px;height:8px;border-radius:50%;background:#34A853;display:inline-block}
-.meter-nums{display:flex;gap:40px;margin:20px 0 22px}
-.meter-nums b{display:block;font-size:clamp(2.4rem,4.5vw,3.6rem);font-weight:300;letter-spacing:-.05em;line-height:1;color:var(--deep)}
-.meter-nums span{font-size:.88rem;color:var(--muted)}
-.chart{background:#fff;border-radius:14px;padding:14px}
-.chart small{display:block;font-size:.75rem;color:var(--faint);margin-bottom:8px}
-
-section.block{padding:110px 0 0}
-.center-head{text-align:center;max-width:760px;margin:0 auto 40px}
-.center-head h2{font-size:clamp(2.2rem,4.6vw,3.6rem);color:var(--deep)}
-.center-head p{color:var(--muted);margin-top:14px}
-
-.switch{display:flex;justify-content:center;margin-bottom:28px}
-.switch-in{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px;gap:4px}
-.switch button{font:500 .95rem/1 var(--font);border:0;background:transparent;color:var(--muted);padding:.8rem 1.25rem;border-radius:999px;cursor:pointer}
-.switch button[aria-selected="true"]{background:var(--deep);color:#fff}
-.cards{display:grid;gap:14px}
-.cards[hidden]{display:none}
-.cards.c3{grid-template-columns:1.05fr 1fr 1fr}
-.cards.c4{grid-template-columns:1fr 1fr 1fr 1fr}
-.feature{position:relative;border-radius:var(--r-md);overflow:hidden;background:var(--deep);color:#fff;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end;padding:24px}
-.feature .bg{position:absolute;left:0;right:0;top:0;height:62%}
-.feature .bg img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.75}
-.feature .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,37,87,0) 30%,rgba(11,37,87,1) 100%)}
-.feature > *:not(.bg){position:relative}
-.feature h3{font-size:1.9rem;letter-spacing:-.03em}
-.feature p{color:rgba(255,255,255,.85);font-size:.93rem;margin-top:10px}
-.feature .pill-btn{margin-top:18px;align-self:flex-start}
-.card{background:#fff;border-radius:var(--r-md);padding:22px 22px 20px;display:flex;flex-direction:column;border:1.5px solid transparent}
-.card.rec{border-color:var(--deep)}
-.chip{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;color:var(--muted)}
-.chip i{width:6px;height:6px;border-radius:50%;background:#34C759;display:inline-block}
-.chip.blue i{background:var(--deep)}
-.card h3{font-size:1.5rem;letter-spacing:-.03em;margin-top:22px;color:var(--deep);font-weight:500}
-.card .for{font-size:.9rem;color:var(--muted);margin-top:8px;min-height:2.9em}
-.price{margin-top:22px;padding:18px;background:var(--paper);border-radius:14px;text-align:center}
-.price b{display:block;font-size:2.4rem;font-weight:400;letter-spacing:-.04em;line-height:1;color:var(--ink)}
-.price span{font-size:.82rem;color:var(--muted)}
-.card ul{list-style:none;padding:0;margin:18px 0 20px;display:grid;gap:9px;align-content:start;flex:1}
-.card li{display:flex;gap:9px;font-size:.92rem;line-height:1.4}
-.card li svg{width:16px;height:16px;flex:none;margin-top:3px;color:var(--deep)}
-.card li.free{color:#0F7A3E;font-weight:500}
-.card li.free svg{color:#0F7A3E}
-.card-cta{display:flex;gap:8px}
-.card-cta .pill-btn{flex:1;justify-content:center;padding:.8rem 1rem;font-size:.9rem}
-
-.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
-.extra{background:#fff;border-radius:var(--r-md);padding:22px}
-.extra h3{font-size:1.15rem;font-weight:500;letter-spacing:-.02em;color:var(--deep);margin-bottom:6px}
-.extra .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.92rem}
-.extra .row:last-of-type{border-bottom:0}
-.extra .row span:first-child{color:var(--muted)}
-.extra .row span:last-child{font-weight:500;white-space:nowrap}
-.extra .note{font-size:.82rem;color:var(--faint);margin-top:6px}
-
-.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);border-radius:var(--r-md);overflow:hidden;min-height:380px;background:#fff}
-.split .txt{background:var(--deep);color:#fff;padding:28px;display:flex;flex-direction:column}
-.split .txt .no{font-size:.85rem;color:rgba(255,255,255,.6)}
-.split .txt h3{font-size:2rem;margin-top:14px;letter-spacing:-.03em}
-.split .txt p{color:rgba(255,255,255,.78);font-size:.92rem;margin-top:12px}
-.split .txt .pill-btn{margin-top:auto;align-self:flex-start;padding:.7rem 1.1rem;font-size:.88rem}
-.split .img{position:relative;background:var(--mist)}
-.split .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top}
-.split.light .txt{background:var(--mist);color:var(--ink)}
-.split.light .txt h3{color:var(--deep)}
-.split.light .txt .no,.split.light .txt p{color:var(--muted)}
-.mini{background:#fff;border-radius:var(--r-md);padding:28px;display:flex;flex-direction:column;min-height:240px}
-.mini .no{font-size:.85rem;color:var(--muted)}
-.mini h3{font-size:2rem;margin-top:14px;color:var(--deep);letter-spacing:-.03em}
-.mini p{color:var(--muted);font-size:.93rem;margin-top:12px;max-width:40ch}
-.bubble{margin-top:auto;padding-top:24px}
-.bubble div{background:#E7FFDB;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.9rem;color:#1F2D1A;max-width:340px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
-.bubble small{display:block;font-size:.72rem;color:#6B7A66;text-align:right;margin-top:4px}
-.kpi-pill{margin-top:auto;padding-top:24px}
-.kpi-pill img{border-radius:12px;max-width:340px;border:1px solid rgba(255,255,255,.2)}
-.mini.dark{background:var(--deep);color:#fff}
-.mini.dark h3{color:#fff}
-.mini.dark p,.mini.dark .no{color:rgba(255,255,255,.75)}
-
-.case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px}
-.case + .case{margin-top:14px}
-.case-txt{background:#fff;border-radius:var(--r-md);padding:32px;display:flex;flex-direction:column}
-.case-txt .chip{font-size:.85rem}
-.case-txt h3{font-size:2.3rem;margin-top:16px;color:var(--deep)}
-.case-txt .body{color:var(--muted);margin-top:14px;font-size:.96rem}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
-.fact{background:var(--paper);border-radius:14px;padding:16px}
-.fact b{display:block;font-size:2rem;font-weight:400;letter-spacing:-.04em;line-height:1;color:var(--deep)}
-.fact span{display:block;font-size:.84rem;color:var(--muted);margin-top:6px;line-height:1.35}
-.quote p{font-size:1.3rem;letter-spacing:-.02em;color:var(--deep);line-height:1.3}
-.quote small{display:block;color:var(--muted);font-size:.86rem;margin-top:8px}
-.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:22px}
-.links .pill-btn{padding:.7rem 1.1rem;font-size:.88rem}
-.case-media{display:grid;gap:14px;align-content:start}
-.frame{background:#fff;border-radius:var(--r-md);padding:10px}
-.frame .bar{display:flex;align-items:center;gap:8px;padding:4px 6px 10px;font-size:.8rem;color:var(--muted)}
-.frame .bar i.g{width:8px;height:8px;border-radius:50%;background:#34A853;display:inline-block}
-.frame .bar .d{display:flex;gap:4px}
-.frame .bar .d i{width:8px;height:8px;border-radius:50%;background:#D3DBE8;display:block}
-.frame img{border-radius:12px}
-
-.promise{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.pr{background:#fff;border-radius:var(--r-md);padding:26px}
-.pr .ico{width:44px;height:44px;border-radius:50%;background:var(--mist);color:var(--deep);display:grid;place-items:center}
-.pr .ico svg{width:21px;height:21px}
-.pr h3{font-size:1.3rem;font-weight:500;letter-spacing:-.02em;margin-top:40px;color:var(--deep)}
-.pr p{color:var(--muted);font-size:.92rem;margin-top:8px}
-
-.about{background:var(--mist);border-radius:var(--r-lg);padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
-.about-h{display:flex;align-items:center;gap:16px}
-.about-h img{width:60px;height:60px}
-.about h2{font-size:clamp(2rem,4vw,3rem);color:var(--deep)}
-.about p{color:var(--muted);margin-top:16px;max-width:58ch}
-.profiles{display:grid;gap:10px}
-.profile{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#fff;border-radius:16px;padding:14px 16px 14px 18px;text-decoration:none}
-.profile b{display:block;font-weight:500;color:var(--deep)}
-.profile span span{color:var(--faint);font-size:.86rem}
-.profile .round{width:38px;height:38px;background:var(--paper)}
-.profile .round svg{width:16px;height:16px}
-
-.faq{max-width:820px;margin:0 auto;display:grid;gap:10px}
-details{background:#fff;border-radius:16px;padding:0 22px}
-summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-weight:500;font-size:1.04rem;position:relative;color:var(--deep)}
+body{margin:0;background:#fff}
+a{color:#0A0A0A}a:hover{color:#2E6FD6}
+summary{list-style:none;cursor:pointer}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:300;color:var(--deep);transition:transform .2s}
-details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
-details p{color:var(--muted);padding:0 0 20px;font-size:.96rem;max-width:66ch}
-
-.final{margin-top:110px;border-radius:var(--r-lg);overflow:hidden;color:#fff;padding:clamp(48px,7vw,96px) clamp(24px,6vw,80px);
-  background:radial-gradient(60% 90% at 90% 10%, rgba(159,211,255,.35), transparent 60%),linear-gradient(160deg,#16408F 0%,#0B2557 60%,#081B42 100%);
-  display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end}
-.final h2{font-size:clamp(2.4rem,5.4vw,4.4rem)}
-.final p{color:rgba(255,255,255,.8);margin-top:18px;max-width:46ch}
-.final .ct{display:grid;gap:10px}
-.final .ct .pill-btn{justify-content:space-between}
-footer{padding:28px 0 36px;color:var(--faint);font-size:.88rem}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer a{color:var(--muted);text-decoration:none;margin-left:18px}
-footer a:hover{color:var(--deep)}
-
-@media (max-width:1060px){
-  .cards.c4{grid-template-columns:1fr 1fr}
-  .cards.c3{grid-template-columns:1fr 1fr}
-  .cards.c3 .feature{grid-column:1/-1;min-height:300px}
-  .cards.c4 .feature{min-height:360px}
-  .promise{grid-template-columns:1fr 1fr}
-}
-@media (max-width:900px){
-  .nav{grid-template-columns:auto 1fr}
-  .nav-l{display:none}
-  .hero-body,.stat,.case,.about,.final,.steps{grid-template-columns:1fr}
-  .hero-body{padding:20px 24px 32px}
-  .stack{min-height:360px;margin-top:10px}
-  .extras{grid-template-columns:1fr}
-}
-@media (max-width:620px){
-  body{font-size:16px}
-  .nav{padding:16px 18px}
-  .nav-r a.lk{display:none}
-  .hero{min-height:0}
-  .hero-notes{grid-template-columns:1fr;gap:12px;padding-top:28px}
-  .stack{min-height:280px}
-  .glass{min-width:0;padding:10px 12px}
-  .glass b{font-size:1.25rem}
-  .cards.c3,.cards.c4,.promise{grid-template-columns:1fr}
-  .cards .feature,.cards.c3 .feature{min-height:300px}
-  .split{grid-template-columns:1fr}
-  .split .img{min-height:240px}
-  .case-txt{padding:24px}
-  section.block{padding-top:80px}
-  .final{margin-top:80px}
-  footer a{margin:0 14px 0 0}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.round{transition:none}}
+@media (max-width:640px){.m-hide{display:none!important}.panel{height:400px!important}.bignum{flex-wrap:wrap}.bigfig{font-size:88px!important}.mgrid b{font-size:20px!important}}
+</style>
+<style>
+html{scroll-behavior:smooth}
+.tab{font:500 14px Inter,sans-serif;border:0;cursor:pointer;padding:12px 20px;border-radius:999px;background:transparent;color:#5B6270}
+.tab[aria-selected="true"]{background:#0A0A0A;color:#fff}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #2E6FD6;outline-offset:3px;border-radius:8px}
+details summary{position:relative;padding-right:32px}
+details summary::after{content:"+";position:absolute;right:0;top:-4px;font-size:24px;font-weight:300}
+details[open] summary::after{content:"–"}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="wrap top" id="top">
+<div style="font-family: Inter, system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; min-height: 100vh; font-size: 16px; line-height: 1.55">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px">
 
-  <header class="hero">
-    <nav class="nav" aria-label="Main">
-      <div class="nav-l">
-        <a class="lk" href="#work">Client work</a>
-        <a class="lk" href="#pricing">Pricing</a>
-        <a class="lk" href="#how">How it works</a>
+    <!-- NAV -->
+    <header style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; flex-wrap: wrap">
+      <a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0A0A0A">
+        <img src="assets/logo.svg" alt="" style="width: 34px; height: 34px">
+        <span style="font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: -0.02em">Dakshesh B</span>
+      </a>
+      <nav class="m-hide" aria-label="Main" style="display: flex; gap: 28px; font-size: 14px; font-weight: 500; flex-wrap: wrap">
+        <a href="#work" style="text-decoration: none">Client work</a>
+        <a href="#pricing" style="text-decoration: none">Pricing</a>
+        <a href="#how" style="text-decoration: none">How it works</a>
+        <a href="#faq" style="text-decoration: none">FAQ</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 18px">
+        <a class="m-hide" href="tel:+918778481650" style="font-size: 14px; font-weight: 500; text-decoration: none">Call me</a>
+        <a href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." style="background: #0A0A0A; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 500; padding: 13px 22px; border-radius: 999px">Get free demo</a>
       </div>
-      <a class="brand" href="#top"><img src="assets/logo.svg" width="34" height="34" alt="">Dakshesh B</a>
-      <div class="nav-r">
-        <a class="lk" href="#faq">FAQ</a>
-        <a class="pill-btn pb-white" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener"><span class="wa-dot" aria-hidden="true"></span>WhatsApp me</a>
-      </div>
-    </nav>
+    </header>
 
-    <div class="hero-body">
-      <div class="hero-left">
-        <span class="rating">
-          <span class="stars" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></span>
-          <span>My clients rank on page 1 · <a href="#work">see the proof</a></span>
+    <!-- HERO -->
+    <section id="top" style="text-align: center; padding: 56px 0 44px">
+      <div style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0A0A0A"></circle><path d="M16.5 12.2h-4.3v1.9h2.4a2.8 2.8 0 1 1-.7-3l1.3-1.3a4.6 4.6 0 1 0 1.3 2.4z" fill="#fff"></path></svg>
+        <span>My clients rank on page 1 of Google, see the proof below</span>
+      </div>
+      <h1 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(44px, 7vw, 84px); line-height: 1.02; letter-spacing: -0.045em; margin: 22px auto 0; max-width: 900px">Websites that bring local businesses customers</h1>
+      <p style="font-size: 18px; margin: 22px auto 0; max-width: 560px">Free demo first. You only pay if you like it.</p>
+      <div style="display: flex; gap: 10px; justify-content: center; margin-top: 30px; flex-wrap: wrap">
+        <a href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." style="background: #0A0A0A; color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 15px; padding: 15px 26px; border-radius: 999px">Get my free demo</a>
+        <a href="#pricing" style="border: 1.5px solid #0A0A0A; color: #0A0A0A; text-decoration: none; font-weight: 500; font-size: 15px; padding: 14px 26px; border-radius: 999px">See pricing</a>
+      </div>
+    </section>
+
+    <!-- HERO PANEL: original illustration of a local street under the Western Ghats -->
+    <figure class="panel" style="margin: 0; position: relative; border-radius: 28px; overflow: hidden; height: 480px; background: #CFE6FB">
+      <svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%" role="img" aria-label="Illustration of a row of local shops, a gym, a boutique, a cafe and a salon, under hills at sunrise">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8EC5F5"></stop><stop offset="0.65" stop-color="#DDEEFC"></stop><stop offset="1" stop-color="#F6FAFF"></stop></linearGradient>
+          <pattern id="awnA" width="24" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#2E6FD6"></rect><rect x="12" width="12" height="10" fill="#FFFFFF"></rect></pattern>
+          <pattern id="awnB" width="24" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#0E2C6B"></rect><rect x="12" width="12" height="10" fill="#BFE9FF"></rect></pattern>
+        </defs>
+        <rect width="1200" height="480" fill="url(#sky)"></rect>
+        <circle cx="930" cy="120" r="70" fill="#FFF6DD"></circle>
+        <circle cx="930" cy="120" r="110" fill="#FFF6DD" opacity="0.35"></circle>
+        <g fill="#FFFFFF" opacity="0.9"><ellipse cx="220" cy="90" rx="70" ry="18"></ellipse><ellipse cx="265" cy="78" rx="44" ry="20"></ellipse><ellipse cx="640" cy="60" rx="60" ry="14"></ellipse><ellipse cx="1080" cy="96" rx="58" ry="15"></ellipse></g>
+        <path d="M0 270 C120 205 230 235 330 195 C430 155 520 205 610 180 C720 150 800 210 900 185 C1010 160 1100 205 1200 190 V480 H0 Z" fill="#A9CBEF"></path>
+        <path d="M0 315 C150 260 260 290 380 255 C500 220 600 270 720 248 C850 225 960 275 1200 250 V480 H0 Z" fill="#6FA2DE"></path>
+        <path d="M0 350 C200 318 360 338 520 320 C700 300 860 336 1200 318 V480 H0 Z" fill="#3E7AC9"></path>
+        <rect y="430" width="1200" height="50" fill="#E3EAF3"></rect>
+        <rect y="426" width="1200" height="6" fill="#C9D4E3"></rect>
+        <g>
+          <rect x="70" y="300" width="190" height="130" fill="#FFFFFF"></rect>
+          <rect x="70" y="288" width="190" height="16" fill="#0E2C6B"></rect>
+          <text x="165" y="300" text-anchor="middle" font-family="Inter Tight, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF" letter-spacing="2">GYM</text>
+          <rect x="70" y="304" width="190" height="14" fill="url(#awnA)"></rect>
+          <rect x="88" y="330" width="70" height="56" fill="#BFE9FF"></rect>
+          <rect x="174" y="330" width="68" height="100" fill="#0E2C6B"></rect>
+          <rect x="102" y="352" width="42" height="6" rx="3" fill="#0E2C6B"></rect>
+          <circle cx="100" cy="355" r="7" fill="#0E2C6B"></circle><circle cx="146" cy="355" r="7" fill="#0E2C6B"></circle>
+        </g>
+        <g>
+          <rect x="300" y="270" width="230" height="160" fill="#F4F8FD"></rect>
+          <polygon points="300,270 415,228 530,270" fill="#0E2C6B"></polygon>
+          <rect x="330" y="280" width="170" height="20" fill="#FFFFFF" stroke="#0E2C6B" stroke-width="2"></rect>
+          <text x="415" y="295" text-anchor="middle" font-family="Inter Tight, sans-serif" font-weight="700" font-size="12" fill="#0E2C6B" letter-spacing="2">BOUTIQUE</text>
+          <rect x="300" y="306" width="230" height="14" fill="url(#awnB)"></rect>
+          <rect x="318" y="334" width="88" height="76" fill="#BFE9FF"></rect>
+          <path d="M340 404 L352 352 L364 404 Z" fill="#2E6FD6"></path><circle cx="352" cy="347" r="6" fill="#2E6FD6"></circle>
+          <path d="M370 404 L382 356 L394 404 Z" fill="#0E2C6B"></path><circle cx="382" cy="351" r="6" fill="#0E2C6B"></circle>
+          <rect x="424" y="334" width="88" height="96" fill="#2E6FD6"></rect>
+          <circle cx="500" cy="384" r="3" fill="#FFFFFF"></circle>
+        </g>
+        <g>
+          <rect x="570" y="310" width="170" height="120" fill="#FFFFFF"></rect>
+          <rect x="570" y="296" width="170" height="16" fill="#2E6FD6"></rect>
+          <text x="655" y="308" text-anchor="middle" font-family="Inter Tight, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF" letter-spacing="2">CAFE</text>
+          <rect x="570" y="312" width="170" height="14" fill="url(#awnA)"></rect>
+          <rect x="586" y="338" width="138" height="60" fill="#BFE9FF"></rect>
+          <rect x="586" y="404" width="138" height="26" fill="#F4F8FD"></rect>
+          <circle cx="620" cy="368" r="12" fill="#FFFFFF"></circle><rect x="608" y="368" width="24" height="10" fill="#FFFFFF"></rect>
+          <circle cx="680" cy="368" r="12" fill="#FFFFFF"></circle><rect x="668" y="368" width="24" height="10" fill="#FFFFFF"></rect>
+        </g>
+        <g>
+          <rect x="780" y="285" width="200" height="145" fill="#F4F8FD"></rect>
+          <rect x="780" y="272" width="200" height="16" fill="#0E2C6B"></rect>
+          <text x="880" y="284" text-anchor="middle" font-family="Inter Tight, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF" letter-spacing="2">SALON</text>
+          <rect x="780" y="288" width="200" height="14" fill="url(#awnB)"></rect>
+          <rect x="798" y="318" width="82" height="70" fill="#BFE9FF"></rect>
+          <circle cx="839" cy="345" r="14" fill="none" stroke="#0E2C6B" stroke-width="3"></circle>
+          <rect x="896" y="318" width="66" height="112" fill="#0E2C6B"></rect>
+        </g>
+        <g>
+          <rect x="1020" y="300" width="160" height="130" fill="#FFFFFF"></rect>
+          <rect x="1020" y="288" width="160" height="16" fill="#2E6FD6"></rect>
+          <text x="1100" y="300" text-anchor="middle" font-family="Inter Tight, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF" letter-spacing="2">YOUR SHOP</text>
+          <rect x="1020" y="304" width="160" height="14" fill="url(#awnA)"></rect>
+          <rect x="1036" y="330" width="128" height="64" fill="#BFE9FF"></rect>
+          <rect x="1060" y="400" width="80" height="30" fill="#0E2C6B"></rect>
+        </g>
+        <g fill="#5BAA7A"><circle cx="280" cy="372" r="24"></circle><circle cx="290" cy="355" r="18"></circle><circle cx="555" cy="380" r="20"></circle><circle cx="1000" cy="372" r="22"></circle></g>
+        <g fill="#3D7F57"><rect x="278" y="392" width="6" height="38"></rect><rect x="553" y="396" width="5" height="34"></rect><rect x="998" y="390" width="6" height="40"></rect></g>
+        <g><rect x="757" y="330" width="4" height="100" fill="#0E2C6B"></rect><rect x="750" y="324" width="18" height="10" rx="3" fill="#0E2C6B"></rect><circle cx="759" cy="338" r="5" fill="#FFF6DD"></circle></g>
+      </svg>
+
+      <div style="position: absolute; top: 20px; left: 20px; right: 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+        <span style="display: inline-flex; align-items: center; gap: 10px; color: #0A0A0A; font-size: 14px; font-weight: 500">
+          <span style="width: 38px; height: 38px; border-radius: 50%; background: #0A0A0A; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span>
+          Local SEO
         </span>
-        <h1>Your business,<br>found on Google.</h1>
-        <div class="hero-notes">
-          <p>I build fast websites and online stores for gyms, boutiques and local shops in Coimbatore and Bangalore.</p>
-          <p>Your demo website is free. If you like it, we go ahead. If you don't, you pay nothing.</p>
+        <span class="m-hide" style="font-size: 13px; color: #0A0A0A">Don't want to wait? <a href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." style="font-weight: 600">Ask for your free demo</a> today.</span>
+      </div>
+
+      <div style="position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); width: min(620px, calc(100% - 32px)); display: flex; flex-direction: column; gap: 10px">
+        <div style="background: #FFFFFF; border-radius: 999px; padding: 8px 8px 8px 10px; display: flex; align-items: center; gap: 10px; box-shadow: 0 18px 40px -18px rgba(14,44,107,0.45)">
+          <span aria-hidden="true" style="width: 34px; height: 34px; border-radius: 50%; border: 1px solid #DADDE3; display: grid; place-items: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></span>
+          <span style="flex: 1; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">best <b>bridal boutique</b> near <b>R.S. Puram</b></span>
+          <span style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid #DADDE3; border-radius: 999px; padding: 7px 12px; font-size: 13px; flex: none"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg>Voice</span>
+          <span aria-hidden="true" style="width: 38px; height: 38px; border-radius: 50%; background: #0A0A0A; display: grid; place-items: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></span>
         </div>
-        <div class="hero-cta">
-          <a class="pill-btn pb-white" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener">Get my free demo</a>
-          <a class="round" href="#pricing" aria-label="See prices"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        </div>
-      </div>
-
-      <div class="stack" aria-label="Websites I've built">
-        <div class="shot s1"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>harshdesignerboutique.com</span></div><img src="assets/harsa-desktop.webp" width="1200" height="750" alt="Harsa Designer Boutique homepage, built by me."></div>
-        <div class="shot s2"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>jpfitness.co.in</span></div><img src="assets/jp-fitness-desktop.webp" width="1200" height="750" alt="JP Fitness homepage, built by me."></div>
-        <div class="shot s3"><img src="assets/jp-fitness-mobile.webp" width="390" height="844" alt="JP Fitness website on a phone."></div>
-        <div class="glass">
-          <small>JP Fitness · Google, last 6 months</small>
-          <div class="n"><div><b>14.8K</b><span>times shown</span></div><div><b>425</b><span>clicks</span></div></div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <section class="story" aria-labelledby="story-title">
-    <p class="kicker">Hi, I'm Dakshesh, a web developer and SEO specialist</p>
-    <h2 id="story-title">I build websites <span class="ip w1"><img src="assets/pill-jp.webp" alt=""></span> that bring local businesses <span class="ip w2"><img src="assets/pill-harsa.webp" alt=""></span> more customers, and show you the proof <span class="ip w3"><img src="assets/pill-gsc.webp" alt=""></span> straight from Google.</h2>
-    <div class="story-cta">
-      <a class="pill-btn pb-deep" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener">Get my free demo</a>
-      <a class="pill-btn pb-outline" href="#pricing">See prices</a>
-    </div>
-  </section>
-
-  <section class="stat" aria-labelledby="stat-title">
-    <div>
-      <h2 id="stat-title">JP Fitness, a gym in Kalapatti, after its new website</h2>
-      <div class="big"><b>30+</b><svg viewBox="0 0 48 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M24 62V4M6 22 24 4l18 18"/></svg></div>
-      <p class="lbl">new members in 75 days</p>
-      <p class="fine">They found the gym through the website. The owner asks new members how they heard about the gym, and the answer keeps being the website.</p>
-      <a class="pill-btn pb-white" href="https://dakshesh.co.in/success-stories/jp-fitness" target="_blank" rel="noopener">Read the full story</a>
-    </div>
-    <div class="meter">
-      <div class="meter-top"><b><i aria-hidden="true"></i>Google Search Console</b><span>jpfitness.co.in · last 6 months</span></div>
-      <div class="meter-nums">
-        <div><b>14.8K</b><span>times shown on Google</span></div>
-        <div><b>425</b><span>clicks to the website</span></div>
-      </div>
-      <div class="chart">
-        <small>Daily clicks and impressions, unedited from Search Console</small>
-        <img src="assets/gsc-chart.webp" width="1000" height="196" alt="Search Console chart for jpfitness.co.in: impressions climb steadily from June to November 2026, with daily clicks throughout.">
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="pricing" aria-labelledby="pricing-title">
-    <div class="center-head">
-      <h2 id="pricing-title">Clear prices, free demo first</h2>
-      <p>One-time price to build. You pay 50% only after you like your free demo, and the rest at launch.</p>
-    </div>
-    <div class="switch">
-      <div class="switch-in" role="tablist" aria-label="Choose what you need">
-        <button role="tab" id="tab-site" aria-selected="true" aria-controls="p-site">Business website</button>
-        <button role="tab" id="tab-store" aria-selected="false" aria-controls="p-store" tabindex="-1">Online store</button>
-      </div>
-    </div>
-
-    <div class="cards c3" id="p-site" role="tabpanel" aria-labelledby="tab-site">
-      <div class="feature">
-        <div class="bg"><img src="assets/jp-fitness-mobile.webp" alt=""></div>
-        <h3>Free demo website</h3>
-        <p>See a real demo of your website before paying anything. Like it, and we build the rest.</p>
-        <a class="pill-btn pb-white" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener">Get my free demo</a>
-      </div>
-      <div class="card">
-        <span class="chip"><i></i>Ready in 7–10 days</span>
-        <h3>Starter website</h3>
-        <p class="for">For a gym, salon, clinic or shop that needs to show up on Google and get calls.</p>
-        <div class="price"><b>₹12,000</b><span>one time</span></div>
-        <ul>
-          <li class="free"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Free demo before you pay</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Up to 4 pages, mobile-first</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>One-tap Call and WhatsApp buttons</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Contact form and Google Map</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Basic Google SEO for your area</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Google Search Console set up</li>
-        </ul>
-        <div class="card-cta">
-          <a class="pill-btn pb-deep" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20for%20the%20Starter%20website%20(%E2%82%B912%2C000)." target="_blank" rel="noopener">Get free demo</a>
-          <a class="pill-btn pb-outline" href="#faq">Questions</a>
+        <div style="background: rgba(255,255,255,0.96); border-radius: 18px; padding: 14px 16px; display: flex; align-items: center; gap: 12px; box-shadow: 0 18px 40px -22px rgba(14,44,107,0.5)">
+          <span style="width: 36px; height: 36px; border-radius: 10px; background: #0E2C6B; color: #fff; display: grid; place-items: center; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 14px; flex: none">H</span>
+          <span style="flex: 1; min-width: 0">
+            <span style="display: block; font-size: 15px; font-weight: 600; color: #1A0DAB">Harsa Designer Boutique, R.S. Puram</span>
+            <span class="m-hide" style="display: block; font-size: 12px; color: #4D5156">harshdesignerboutique.com · bridal blouses, aari work, custom outfits</span>
+          </span>
+          <span style="font-size: 12px; font-weight: 600; background: #EAF5FF; color: #0E2C6B; padding: 6px 10px; border-radius: 999px; flex: none">#3 on Google</span>
         </div>
       </div>
-      <div class="card rec">
-        <span class="chip blue"><i></i>Recommended · Ready in 7–10 days</span>
-        <h3>Business website</h3>
-        <p class="for">For businesses with several services that want each one to rank on Google.</p>
-        <div class="price"><b>₹17,000</b><span>one time</span></div>
-        <ul>
-          <li class="free"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Free demo before you pay</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Up to 8 pages, everything in Starter</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>A page for each service, set up to rank</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Photo gallery and FAQ page</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Google Business Profile set up</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Google Analytics for visitors and enquiries</li>
-        </ul>
-        <div class="card-cta">
-          <a class="pill-btn pb-deep" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20for%20the%20Business%20website%20(%E2%82%B917%2C000)." target="_blank" rel="noopener">Get free demo</a>
-          <a class="pill-btn pb-outline" href="#faq">Questions</a>
+    </figure>
+
+    <!-- TOOL STRIP -->
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 24px 36px; flex-wrap: wrap; padding: 34px 8px 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">
+      <span style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0; color: #5B6270">Every site comes set up with</span>
+      <span>Google Search Console</span>
+      <span>Google Business Profile</span>
+      <span>WhatsApp</span>
+      <span>WooCommerce</span>
+      <span>Razorpay UPI</span>
+    </div>
+
+    <!-- RESULTS -->
+    <section id="work" style="padding: 130px 0 0">
+      <h2 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(34px, 4.6vw, 56px); letter-spacing: -0.04em; line-height: 1.05; margin: 0; text-align: center">Real results from real local businesses</h2>
+      <p style="text-align: center; color: #5B6270; margin: 16px auto 0; max-width: 560px">Numbers from Google Search Console, Google's own tool for site owners. Both businesses are in Coimbatore.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 48px">
+        <article style="background: #0A0A0A; color: #FFFFFF; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 26px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+            <span style="font-size: 13px; color: #B8BCC6">Unisex gym · Kalapatti</span>
+            <a href="https://jpfitness.co.in/" style="color: #FFFFFF; font-size: 13px">jpfitness.co.in</a>
+          </div>
+          <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 34px; letter-spacing: -0.03em; margin: 0">JP Fitness</h3>
+          <div class="bignum" style="display: flex; align-items: flex-end; gap: 14px">
+            <span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 120px; line-height: 0.85; letter-spacing: -0.06em" class="bigfig">30+</span>
+            <span style="font-size: 15px; color: #B8BCC6; padding-bottom: 6px">new members in 75 days, found through the website</span>
+          </div>
+          <div class="mgrid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+            <div style="background: #1C1C1E; border-radius: 16px; padding: 16px"><b style="display: block; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px">14.8K</b><span style="font-size: 12px; color: #B8BCC6">times on Google, 6 months</span></div>
+            <div style="background: #1C1C1E; border-radius: 16px; padding: 16px"><b style="display: block; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px">425</b><span style="font-size: 12px; color: #B8BCC6">clicks from Google</span></div>
+            <div style="background: #1C1C1E; border-radius: 16px; padding: 16px"><b style="display: block; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px">Page 1</b><span style="font-size: 12px; color: #B8BCC6">for "gym near me"</span></div>
+          </div>
+          <p style="margin: 0; font-size: 20px; line-height: 1.35; letter-spacing: -0.01em">"Honestly, I did not believe in SEO."<span style="display: block; font-size: 13px; color: #B8BCC6; margin-top: 8px">Jaya Prakash, owner and head trainer</span></p>
+          <a href="https://dakshesh.co.in/success-stories/jp-fitness" style="align-self: flex-start; background: #FFFFFF; color: #0A0A0A; text-decoration: none; font-weight: 500; font-size: 14px; padding: 12px 20px; border-radius: 999px">Read the full story</a>
+        </article>
+        <article style="background: #EAF5FF; color: #0A0A0A; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 26px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+            <span style="font-size: 13px; color: #3F4A5C">Bridal boutique · R.S. Puram</span>
+            <a href="https://harshdesignerboutique.com/" style="font-size: 13px">harshdesignerboutique.com</a>
+          </div>
+          <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 34px; letter-spacing: -0.03em; margin: 0">Harsa Designer Boutique</h3>
+          <div class="bignum" style="display: flex; align-items: flex-end; gap: 14px">
+            <span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 120px; line-height: 0.85; letter-spacing: -0.06em" class="bigfig">#3</span>
+            <span style="font-size: 15px; color: #3F4A5C; padding-bottom: 6px">on Google for its own name, within 3 months of launch</span>
+          </div>
+          <div class="mgrid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+            <div style="background: #FFFFFF; border-radius: 16px; padding: 16px"><b style="display: block; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px">4.6K</b><span style="font-size: 12px; color: #3F4A5C">times on Google, 3 months</span></div>
+            <div style="background: #FFFFFF; border-radius: 16px; padding: 16px"><b style="display: block; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px">59</b><span style="font-size: 12px; color: #3F4A5C">clicks from Google</span></div>
+            <div style="background: #FFFFFF; border-radius: 16px; padding: 16px"><b style="display: block; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px">8 pages</b><span style="font-size: 12px; color: #3F4A5C">one for each service</span></div>
+          </div>
+          <p style="margin: 0; font-size: 20px; line-height: 1.35; letter-spacing: -0.01em">ChatGPT already sends visitors who ask it about boutiques in Coimbatore.</p>
+          <a href="https://dakshesh.co.in/work/harsa-designer-boutique" style="align-self: flex-start; background: #0A0A0A; color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 14px; padding: 12px 20px; border-radius: 999px">Read the case study</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" style="padding: 130px 0 0">
+      <h2 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(34px, 4.6vw, 56px); letter-spacing: -0.04em; line-height: 1.05; margin: 0; text-align: center">Simple pricing, free demo first</h2>
+      <p style="text-align: center; color: #5B6270; margin: 16px auto 0; max-width: 560px">One-time price to build. Pay 50% after you like your free demo, and the rest at launch.</p>
+      <div style="display: flex; justify-content: center; margin-top: 32px">
+        <div role="tablist" aria-label="Choose what you need" style="display: inline-flex; gap: 4px; padding: 5px; border-radius: 999px; background: #F2F3F5">
+          <button role="tab" id="tab-site" aria-selected="true" aria-controls="p-site" class="tab">Business website</button>
+            <button role="tab" id="tab-store" aria-selected="false" aria-controls="p-store" class="tab" tabindex="-1">Online store</button>
         </div>
       </div>
-    </div>
 
-    <div class="cards c4" id="p-store" role="tabpanel" aria-labelledby="tab-store" hidden>
-      <div class="feature">
-        <div class="bg"><img src="assets/harsa-desktop.webp" alt="" style="object-position:70% top"></div>
-        <h3>Free demo store</h3>
-        <p>See a demo of your online store before paying anything. Like it, and we build the rest.</p>
-        <a class="pill-btn pb-white" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20of%20an%20online%20store%20for%20my%20business." target="_blank" rel="noopener">Get my free demo</a>
-      </div>
-      <div class="card">
-        <span class="chip"><i></i>Ready in 3–4 weeks</span>
-        <h3>Starter store</h3>
-        <p class="for">For a shop starting to sell online with a small range.</p>
-        <div class="price"><b>₹45,000</b><span>one time</span></div>
-        <ul>
-          <li class="free"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Free demo before you pay</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>WooCommerce, up to 30 products</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Ready design in your brand colours</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>UPI, card and cash on delivery</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Shipping and order emails set up</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>WhatsApp chat button</li>
-        </ul>
-        <div class="card-cta"><a class="pill-btn pb-deep" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20for%20the%20Starter%20store%20(%E2%82%B945%2C000)." target="_blank" rel="noopener">Get free demo</a></div>
-      </div>
-      <div class="card rec">
-        <span class="chip blue"><i></i>Recommended · 3–4 weeks</span>
-        <h3>Business store</h3>
-        <p class="for">For an established shop that wants a custom look and its products on Google.</p>
-        <div class="price"><b>₹65,000</b><span>one time</span></div>
-        <ul>
-          <li class="free"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Free demo before you pay</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Up to 100 products</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Custom design for your brand</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Google SEO for shop and products</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Coupons, offers and Analytics</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Training to add products yourself</li>
-        </ul>
-        <div class="card-cta"><a class="pill-btn pb-deep" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20for%20the%20Business%20store%20(%E2%82%B965%2C000)." target="_blank" rel="noopener">Get free demo</a></div>
-      </div>
-      <div class="card">
-        <span class="chip"><i></i>Timeline agreed with you</span>
-        <h3>Premium store</h3>
-        <p class="for">For bigger catalogues, or features built to order.</p>
-        <div class="price"><b>₹90,000+</b><span>starting price</span></div>
-        <ul>
-          <li class="free"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Free demo before you pay</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>100+ products</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Everything in Business store</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Custom features for how you sell</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Delivery partner or stock tools</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z"/></svg>Priority support, first month</li>
-        </ul>
-        <div class="card-cta"><a class="pill-btn pb-outline" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20quote%20and%20free%20demo%20for%20a%20Premium%20store." target="_blank" rel="noopener">Get a quote</a></div>
-      </div>
-    </div>
-
-    <div class="extras">
-      <div class="extra">
-        <h3>Monthly care after launch</h3>
-        <div class="row"><span>Business website</span><span>from ₹1,700/mo</span></div>
-        <div class="row"><span>Online store</span><span>from ₹3,500/mo</span></div>
-        <p class="note">Updates, backups, security, SEO upkeep and small changes. Starts once your site has had time to rank.</p>
-      </div>
-      <div class="extra">
-        <h3>Add when you need</h3>
-        <div class="row"><span>Extra page</span><span>₹1,500</span></div>
-        <div class="row"><span>I upload extra products</span><span>₹30 each</span></div>
-        <div class="row"><span>More rounds of changes</span><span>quoted first</span></div>
-      </div>
-      <div class="extra">
-        <h3>Paid by you, directly</h3>
-        <div class="row"><span>Domain name and hosting</span><span>yearly</span></div>
-        <div class="row"><span>Paid plugins or themes</span><span>if needed</span></div>
-        <div class="row"><span>Payment gateway fees</span><span>per order</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="how" aria-labelledby="how-title">
-    <div class="center-head">
-      <h2 id="how-title">How working with me works</h2>
-      <p>You see your website before you pay a single rupee.</p>
-    </div>
-    <div class="steps">
-      <div class="mini">
-        <span class="no">Step 1</span>
-        <h3>Message me on WhatsApp</h3>
-        <p>Tell me your business name, area and services, and send a few photos. That's all I need to start.</p>
-        <div class="bubble" aria-hidden="true"><div>Hi Dakshesh, I run a boutique in R.S. Puram. Can you make a free demo website for us?<small>10:42 ✓✓</small></div></div>
-      </div>
-      <div class="split">
-        <div class="txt">
-          <span class="no">Step 2</span>
-          <h3>Get your free demo</h3>
-          <p>I design a demo of your website in a few days. No payment and no commitment.</p>
-          <a class="pill-btn pb-white" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener">Get my free demo</a>
-        </div>
-        <div class="img"><img src="assets/jp-fitness-mobile.webp" alt="" loading="lazy"></div>
-      </div>
-      <div class="split light">
-        <div class="txt">
-          <span class="no">Step 3</span>
-          <h3>Like it? Pay 50% and we build</h3>
-          <p>You get a fixed price and a simple signed agreement. I build the full site, with two rounds of changes included.</p>
-        </div>
-        <div class="img"><img src="assets/harsa-desktop.webp" alt="" loading="lazy" style="object-position:62% top"></div>
-      </div>
-      <div class="mini dark">
-        <span class="no">Step 4</span>
-        <h3>Go live, pay the rest</h3>
-        <p>Pay the other 50% at launch. I set up Google Search Console so you can watch people find you.</p>
-        <div class="kpi-pill"><img src="assets/pill-gsc.webp" width="360" height="57" alt="Search Console numbers for JP Fitness: 425 clicks and 14.8K impressions." loading="lazy"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="work" aria-labelledby="work-title">
-    <div class="center-head">
-      <h2 id="work-title">Client work, with real Google results</h2>
-      <p>Numbers and screenshots straight from Google Search Console, the tool Google gives site owners. Unedited.</p>
-    </div>
-
-    <article class="case">
-      <div class="case-txt">
-        <span class="chip"><i></i>Unisex gym · Kalapatti, Coimbatore</span>
-        <h3>JP Fitness</h3>
-        <p class="body">The gym relied on walk-ins and word of mouth. I rebuilt the website for budget phones, added one-tap Call and WhatsApp buttons, and set up local SEO for Kalapatti.</p>
-        <div class="facts">
-          <div class="fact"><b>30+</b><span>new members in 75 days from the website</span></div>
-          <div class="fact"><b>Page 1</b><span>for "gym near me" around Kalapatti</span></div>
-          <div class="fact"><b>14.8K</b><span>times shown on Google, last 6 months</span></div>
-          <div class="fact"><b>425</b><span>clicks from Google, last 6 months</span></div>
-        </div>
-        <div class="quote">
-          <p>"Honestly, I did not believe in SEO."</p>
-          <small>Jaya Prakash, owner and head trainer. Now, when he asks new members how they found the gym, they keep saying the website.</small>
-        </div>
-        <div class="links">
-          <a class="pill-btn pb-deep" href="https://jpfitness.co.in/" target="_blank" rel="noopener">Visit the website</a>
-          <a class="pill-btn pb-outline" href="https://dakshesh.co.in/success-stories/jp-fitness" target="_blank" rel="noopener">Full story</a>
+      <div id="p-site" role="tabpanel" aria-labelledby="tab-site">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 36px">
+          <article style="background: #F6F7F9; border-radius: 28px; padding: 32px; display: flex; flex-direction: column">
+            <span style="font-size: 13px; color: #5B6270">Ready in 7–10 days</span>
+            <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 28px; letter-spacing: -0.03em; margin: 12px 0 0">Starter website</h3>
+            <p style="color: #5B6270; margin: 8px 0 0; font-size: 15px">For a gym, salon, clinic or shop that needs to show up on Google and get calls.</p>
+            <p style="margin: 28px 0 0"><span style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 56px; letter-spacing: -0.05em">₹12,000</span> <span style="color: #5B6270; font-size: 14px">one time</span></p>
+            <ul style="list-style: none; padding: 0; margin: 24px 0 28px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; flex: 1">
+              <li style="font-weight: 600; color: #0E7A3E">✓&nbsp; Free demo before you pay</li>
+              <li>✓&nbsp; Up to 4 pages, mobile-first</li>
+              <li>✓&nbsp; One-tap Call and WhatsApp buttons</li>
+              <li>✓&nbsp; Contact form and Google Map</li>
+              <li>✓&nbsp; Basic Google SEO for your area</li>
+              <li>✓&nbsp; Google Search Console set up</li>
+            </ul>
+            <a href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20for%20the%20Starter%20website%20(%E2%82%B912%2C000)." style="text-align: center; border: 1.5px solid #0A0A0A; color: #0A0A0A; text-decoration: none; font-weight: 500; padding: 14px; border-radius: 999px">Get a free demo</a>
+          </article>
+          <article style="background: #0A0A0A; color: #FFFFFF; border-radius: 28px; padding: 32px; display: flex; flex-direction: column">
+            <span style="font-size: 13px; color: #B8BCC6">Recommended · Ready in 7–10 days</span>
+            <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 28px; letter-spacing: -0.03em; margin: 12px 0 0">Business website</h3>
+            <p style="color: #B8BCC6; margin: 8px 0 0; font-size: 15px">For businesses with several services that want each one to rank on Google.</p>
+            <p style="margin: 28px 0 0"><span style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 56px; letter-spacing: -0.05em">₹17,000</span> <span style="color: #B8BCC6; font-size: 14px">one time</span></p>
+            <ul style="list-style: none; padding: 0; margin: 24px 0 28px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; flex: 1">
+              <li style="font-weight: 600; color: #7EE2A8">✓&nbsp; Free demo before you pay</li>
+              <li>✓&nbsp; Up to 8 pages, everything in Starter</li>
+              <li>✓&nbsp; A page for each service, set up to rank</li>
+              <li>✓&nbsp; Photo gallery and FAQ page</li>
+              <li>✓&nbsp; Google Business Profile set up</li>
+              <li>✓&nbsp; Google Analytics for visitors and enquiries</li>
+            </ul>
+            <a href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20for%20the%20Business%20website%20(%E2%82%B917%2C000)." style="text-align: center; background: #FFFFFF; color: #0A0A0A; text-decoration: none; font-weight: 500; padding: 15px; border-radius: 999px">Get a free demo</a>
+          </article>
         </div>
       </div>
-      <div class="case-media">
-        <div class="frame"><div class="bar"><span class="d" aria-hidden="true"><i></i><i></i><i></i></span>jpfitness.co.in</div><img src="assets/jp-fitness-desktop.webp" width="1200" height="750" loading="lazy" alt="JP Fitness homepage on desktop."></div>
-        <div class="frame"><div class="bar"><i class="g" aria-hidden="true"></i>Google Search Console · last 6 months</div><img src="assets/jp-fitness-search-console.webp" width="1400" height="725" loading="lazy" alt="Google Search Console for jpfitness.co.in over 6 months: 425 total clicks, 14.8K impressions, 2.9% average click rate, average position 6. Top searches include jp fitness, jp fitness kalapatti, jp fitness coimbatore and gym near me."></div>
-      </div>
-    </article>
 
-    <article class="case">
-      <div class="case-txt">
-        <span class="chip"><i></i>Bridal boutique · R.S. Puram, Coimbatore</span>
-        <h3>Harsa Designer Boutique</h3>
-        <p class="body">An 8-page website with its own page for each service (bridal blouses, aari work, custom outfits and stitching), plus a lookbook, FAQ, blog and one-tap WhatsApp consultations. Launched September 2026.</p>
-        <div class="facts">
-          <div class="fact"><b>#3</b><span>on Google for the boutique's own name</span></div>
-          <div class="fact"><b>4.6K</b><span>times shown on Google, first 3 months</span></div>
-          <div class="fact"><b>59</b><span>clicks from Google, first 3 months</span></div>
-          <div class="fact"><b>ChatGPT</b><span>already sends visitors to the site</span></div>
+      <div id="p-store" role="tabpanel" aria-labelledby="tab-store" hidden>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 36px">
+          <article style="background: #F6F7F9; border-radius: 28px; padding: 30px; display: flex; flex-direction: column">
+            <span style="font-size: 13px; color: #5B6270">Ready in 3–4 weeks</span>
+            <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.03em; margin: 12px 0 0">Starter store</h3>
+            <p style="color: #5B6270; margin: 8px 0 0; font-size: 15px">For a shop starting to sell online with a small range.</p>
+            <p style="margin: 26px 0 0"><span style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 50px; letter-spacing: -0.05em">₹45,000</span></p>
+            <ul style="list-style: none; padding: 0; margin: 22px 0 26px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; flex: 1">
+              <li style="font-weight: 600; color: #0E7A3E">✓&nbsp; Free demo before you pay</li>
+              <li>✓&nbsp; WooCommerce, up to 30 products</li>
+              <li>✓&nbsp; Ready design in your brand colours</li>
+              <li>✓&nbsp; UPI, card and cash on delivery</li>
+              <li>✓&nbsp; Shipping and order emails set up</li>
+            </ul>
+            <a href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20for%20the%20Starter%20store%20(%E2%82%B945%2C000)." style="text-align: center; border: 1.5px solid #0A0A0A; color: #0A0A0A; text-decoration: none; font-weight: 500; padding: 14px; border-radius: 999px">Get a free demo</a>
+          </article>
+          <article style="background: #0A0A0A; color: #FFFFFF; border-radius: 28px; padding: 30px; display: flex; flex-direction: column">
+            <span style="font-size: 13px; color: #B8BCC6">Recommended · 3–4 weeks</span>
+            <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.03em; margin: 12px 0 0">Business store</h3>
+            <p style="color: #B8BCC6; margin: 8px 0 0; font-size: 15px">For an established shop that wants a custom look and its products on Google.</p>
+            <p style="margin: 26px 0 0"><span style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 50px; letter-spacing: -0.05em">₹65,000</span></p>
+            <ul style="list-style: none; padding: 0; margin: 22px 0 26px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; flex: 1">
+              <li style="font-weight: 600; color: #7EE2A8">✓&nbsp; Free demo before you pay</li>
+              <li>✓&nbsp; Up to 100 products</li>
+              <li>✓&nbsp; Custom design for your brand</li>
+              <li>✓&nbsp; Google SEO for shop and products</li>
+              <li>✓&nbsp; Coupons, offers and Analytics</li>
+              <li>✓&nbsp; Training to add products yourself</li>
+            </ul>
+            <a href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20for%20the%20Business%20store%20(%E2%82%B965%2C000)." style="text-align: center; background: #FFFFFF; color: #0A0A0A; text-decoration: none; font-weight: 500; padding: 15px; border-radius: 999px">Get a free demo</a>
+          </article>
+          <article style="background: #F6F7F9; border-radius: 28px; padding: 30px; display: flex; flex-direction: column">
+            <span style="font-size: 13px; color: #5B6270">Timeline agreed with you</span>
+            <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.03em; margin: 12px 0 0">Premium store</h3>
+            <p style="color: #5B6270; margin: 8px 0 0; font-size: 15px">For bigger catalogues, or features built to order.</p>
+            <p style="margin: 26px 0 0"><span style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 50px; letter-spacing: -0.05em">₹90,000+</span></p>
+            <ul style="list-style: none; padding: 0; margin: 22px 0 26px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; flex: 1">
+              <li style="font-weight: 600; color: #0E7A3E">✓&nbsp; Free demo before you pay</li>
+              <li>✓&nbsp; 100+ products, everything in Business</li>
+              <li>✓&nbsp; Custom features for how you sell</li>
+              <li>✓&nbsp; Delivery partner or stock tools</li>
+              <li>✓&nbsp; Priority support, first month</li>
+            </ul>
+            <a href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20quote%20and%20free%20demo%20for%20a%20Premium%20store." style="text-align: center; border: 1.5px solid #0A0A0A; color: #0A0A0A; text-decoration: none; font-weight: 500; padding: 14px; border-radius: 999px">Get a quote</a>
+          </article>
         </div>
-        <div class="links">
-          <a class="pill-btn pb-deep" href="https://harshdesignerboutique.com/" target="_blank" rel="noopener">Visit the website</a>
-          <a class="pill-btn pb-outline" href="https://dakshesh.co.in/work/harsa-designer-boutique" target="_blank" rel="noopener">Case study</a>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px">
+        <div style="border: 1px solid #E6E8EC; border-radius: 22px; padding: 24px">
+          <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 18px; margin: 0">Monthly care after launch</h3>
+          <p style="margin: 12px 0 0; display: flex; justify-content: space-between; font-size: 14px"><span style="color: #5B6270">Business website</span><b>from ₹1,700/mo</b></p>
+          <p style="margin: 8px 0 0; display: flex; justify-content: space-between; font-size: 14px"><span style="color: #5B6270">Online store</span><b>from ₹3,500/mo</b></p>
+          <p style="margin: 10px 0 0; font-size: 12px; color: #5B6270">Updates, backups, security and SEO upkeep. Starts once your site has had time to rank.</p>
+        </div>
+        <div style="border: 1px solid #E6E8EC; border-radius: 22px; padding: 24px">
+          <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 18px; margin: 0">Add when you need</h3>
+          <p style="margin: 12px 0 0; display: flex; justify-content: space-between; font-size: 14px"><span style="color: #5B6270">Extra page</span><b>₹1,500</b></p>
+          <p style="margin: 8px 0 0; display: flex; justify-content: space-between; font-size: 14px"><span style="color: #5B6270">I upload extra products</span><b>₹30 each</b></p>
+          <p style="margin: 8px 0 0; display: flex; justify-content: space-between; font-size: 14px"><span style="color: #5B6270">More rounds of changes</span><b>quoted first</b></p>
+        </div>
+        <div style="border: 1px solid #E6E8EC; border-radius: 22px; padding: 24px">
+          <h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 18px; margin: 0">Paid by you, directly</h3>
+          <p style="margin: 12px 0 0; display: flex; justify-content: space-between; font-size: 14px"><span style="color: #5B6270">Domain and hosting</span><b>yearly</b></p>
+          <p style="margin: 8px 0 0; display: flex; justify-content: space-between; font-size: 14px"><span style="color: #5B6270">Paid plugins or themes</span><b>if needed</b></p>
+          <p style="margin: 8px 0 0; display: flex; justify-content: space-between; font-size: 14px"><span style="color: #5B6270">Payment gateway fees</span><b>per order</b></p>
         </div>
       </div>
-      <div class="case-media">
-        <div class="frame"><div class="bar"><span class="d" aria-hidden="true"><i></i><i></i><i></i></span>harshdesignerboutique.com</div><img src="assets/harsa-desktop.webp" width="1200" height="750" loading="lazy" alt="Harsa Designer Boutique homepage: a bride in a red and gold silk saree beside the headline Bridal Elegance, Designed Around You."></div>
-        <div class="frame"><div class="bar"><i class="g" aria-hidden="true"></i>Google Search Console · first 3 months</div><img src="assets/harsa-search-console.webp" width="1400" height="363" loading="lazy" alt="Google Search Console for harshdesignerboutique.com over 3 months: 59 total clicks, 4.6K impressions, 1.3% average click rate, average position 8.6, with impressions rising since launch."></div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" style="padding: 130px 0 0">
+      <h2 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(34px, 4.6vw, 56px); letter-spacing: -0.04em; line-height: 1.05; margin: 0; text-align: center">See your website before you pay</h2>
+      <ol style="list-style: none; padding: 0; margin: 48px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+        <li style="background: #F6F7F9; border-radius: 24px; padding: 28px; min-height: 220px; display: flex; flex-direction: column"><span style="width: 36px; height: 36px; border-radius: 50%; background: #0A0A0A; color: #fff; display: grid; place-items: center; font-weight: 600; font-size: 14px">1</span><h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.02em; margin: 28px 0 0">Message me on WhatsApp</h3><p style="color: #5B6270; font-size: 15px; margin: 8px 0 0">Your business name, area, services and a few photos.</p></li>
+        <li style="background: #EAF5FF; border-radius: 24px; padding: 28px; min-height: 220px; display: flex; flex-direction: column"><span style="width: 36px; height: 36px; border-radius: 50%; background: #0A0A0A; color: #fff; display: grid; place-items: center; font-weight: 600; font-size: 14px">2</span><h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.02em; margin: 28px 0 0">Get your free demo</h3><p style="color: #3F4A5C; font-size: 15px; margin: 8px 0 0">I design a demo of your website in a few days. No payment, no commitment.</p></li>
+        <li style="background: #F6F7F9; border-radius: 24px; padding: 28px; min-height: 220px; display: flex; flex-direction: column"><span style="width: 36px; height: 36px; border-radius: 50%; background: #0A0A0A; color: #fff; display: grid; place-items: center; font-weight: 600; font-size: 14px">3</span><h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.02em; margin: 28px 0 0">Like it? Pay 50%</h3><p style="color: #5B6270; font-size: 15px; margin: 8px 0 0">Fixed price and a signed agreement. I build the full site, with two rounds of changes.</p></li>
+        <li style="background: #0A0A0A; color: #fff; border-radius: 24px; padding: 28px; min-height: 220px; display: flex; flex-direction: column"><span style="width: 36px; height: 36px; border-radius: 50%; background: #fff; color: #0A0A0A; display: grid; place-items: center; font-weight: 600; font-size: 14px">4</span><h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.02em; margin: 28px 0 0">Go live, pay the rest</h3><p style="color: #B8BCC6; font-size: 15px; margin: 8px 0 0">I set up Google Search Console so you can watch people find you.</p></li>
+      </ol>
+    </section>
+
+    <!-- PROMISE -->
+    <section style="padding: 130px 0 0">
+      <h2 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(34px, 4.6vw, 56px); letter-spacing: -0.04em; line-height: 1.05; margin: 0; text-align: center">What you get, in writing</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; margin-top: 48px">
+        <div style="border-top: 2px solid #0A0A0A; padding-top: 18px"><h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 20px; margin: 0">The website is yours</h3><p style="color: #5B6270; font-size: 15px; margin: 8px 0 0">Once paid, the site, domain and content belong to you. I hand over every file and login if we stop working together.</p></div>
+        <div style="border-top: 2px solid #0A0A0A; padding-top: 18px"><h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 20px; margin: 0">Never taken down</h3><p style="color: #5B6270; font-size: 15px; margin: 8px 0 0">I will never close, block or switch off your website without your permission.</p></div>
+        <div style="border-top: 2px solid #0A0A0A; padding-top: 18px"><h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 20px; margin: 0">See your own results</h3><p style="color: #5B6270; font-size: 15px; margin: 8px 0 0">You get your own Google Search Console and Analytics access to check the numbers yourself.</p></div>
+        <div style="border-top: 2px solid #0A0A0A; padding-top: 18px"><h3 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 20px; margin: 0">Talk to the builder</h3><p style="color: #5B6270; font-size: 15px; margin: 8px 0 0">No account managers. You message me on WhatsApp, and I build your site.</p></div>
       </div>
-    </article>
-  </section>
+    </section>
 
-  <section class="block" aria-labelledby="promise-title">
-    <div class="center-head">
-      <h2 id="promise-title">What you get, in writing</h2>
-      <p>Every project comes with a simple signed agreement.</p>
-    </div>
-    <div class="promise">
-      <div class="pr"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><h3>The website is yours</h3><p>Once paid, the site, domain and content belong to you. If we stop working together, I hand over every file and login.</p></div>
-      <div class="pr"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Never taken down</h3><p>I will never close, block or switch off your website without your permission.</p></div>
-      <div class="pr"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span><h3>See your own results</h3><p>You get your own Google Search Console and Analytics access, so you can check the numbers yourself.</p></div>
-      <div class="pr"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><h3>Talk to the builder</h3><p>No account managers. You message me on WhatsApp, and I'm the one who builds your site.</p></div>
-    </div>
-  </section>
-
-  <section class="block" aria-labelledby="about-title">
-    <div class="about">
-      <div>
-        <div class="about-h"><img src="assets/logo.svg" width="60" height="60" alt=""><h2 id="about-title">Hi, I'm Dakshesh</h2></div>
-        <p>I'm a full-stack developer and SEO engineer based in Bangalore, working with businesses in Bangalore and Coimbatore. Alongside client websites, I build my own products: MyKavo, a website-monitoring tool, and BillZap, a GST billing app on Google Play.</p>
-        <p>So your website is built by someone who knows both the code and how Google ranks it: fast pages, clean structure and local SEO from day one.</p>
+    <!-- ABOUT -->
+    <section style="padding: 130px 0 0">
+      <div style="background: #F6F7F9; border-radius: 28px; padding: 44px; display: flex; gap: 40px; flex-wrap: wrap; align-items: flex-start">
+        <div style="flex: 1 1 420px; min-width: 0">
+          <img src="assets/logo.svg" alt="" style="width: 56px; height: 56px">
+          <h2 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 40px; letter-spacing: -0.04em; margin: 20px 0 0">Hi, I'm Dakshesh</h2>
+          <p style="color: #5B6270; margin: 14px 0 0; max-width: 560px">A full-stack developer and SEO engineer in Bangalore, working with businesses in Bangalore and Coimbatore. I also build my own products: MyKavo, a website-monitoring tool, and BillZap, a GST billing app on Google Play. So your site is built by someone who knows the code and how Google ranks it.</p>
+        </div>
+        <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px">
+          <a href="https://dakshesh.co.in" style="display: flex; justify-content: space-between; background: #fff; border-radius: 16px; padding: 16px 18px; text-decoration: none; font-weight: 500">Portfolio <span style="color: #5B6270; font-weight: 400">dakshesh.co.in ↗</span></a>
+          <a href="https://in.linkedin.com/in/daksheshb" style="display: flex; justify-content: space-between; background: #fff; border-radius: 16px; padding: 16px 18px; text-decoration: none; font-weight: 500">LinkedIn <span style="color: #5B6270; font-weight: 400">Dakshesh B ↗</span></a>
+          <a href="https://dakshesh.co.in/results" style="display: flex; justify-content: space-between; background: #fff; border-radius: 16px; padding: 16px 18px; text-decoration: none; font-weight: 500">All client results <span style="color: #5B6270; font-weight: 400">Search Console ↗</span></a>
+          <a href="https://github.com/dakshu007" style="display: flex; justify-content: space-between; background: #fff; border-radius: 16px; padding: 16px 18px; text-decoration: none; font-weight: 500">GitHub <span style="color: #5B6270; font-weight: 400">dakshu007 ↗</span></a>
+        </div>
       </div>
-      <div class="profiles">
-        <a class="profile" href="https://dakshesh.co.in" target="_blank" rel="noopener"><span><b>Portfolio</b><span>dakshesh.co.in</span></span><span class="round" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-        <a class="profile" href="https://in.linkedin.com/in/daksheshb" target="_blank" rel="noopener"><span><b>LinkedIn</b><span>Dakshesh B</span></span><span class="round" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-        <a class="profile" href="https://dakshesh.co.in/results" target="_blank" rel="noopener"><span><b>All client results</b><span>From Google Search Console</span></span><span class="round" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-        <a class="profile" href="https://github.com/dakshu007" target="_blank" rel="noopener"><span><b>GitHub</b><span>dakshu007</span></span><span class="round" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" style="padding: 130px 0 0; max-width: 820px; margin: 0 auto">
+      <h2 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(34px, 4.6vw, 56px); letter-spacing: -0.04em; line-height: 1.05; margin: 0 0 36px; text-align: center">Questions owners ask</h2>
+      <details style="border-bottom: 1px solid #E6E8EC; padding: 20px 0"><summary style="font-weight: 600; font-size: 17px">Is the demo really free?</summary><p style="color: #5B6270; margin: 10px 0 0">Yes. I design a demo of your website before you pay anything. Like it, and you pay 50% to start. If not, you pay nothing.</p></details>
+      <details style="border-bottom: 1px solid #E6E8EC; padding: 20px 0"><summary style="font-weight: 600; font-size: 17px">How soon will I show up on Google?</summary><p style="color: #5B6270; margin: 10px 0 0">A new site usually takes around three months to rank well. JP Fitness got new members within 75 days of launch.</p></details>
+      <details style="border-bottom: 1px solid #E6E8EC; padding: 20px 0"><summary style="font-weight: 600; font-size: 17px">Why are you cheaper than agencies?</summary><p style="color: #5B6270; margin: 10px 0 0">You work with me directly, so you don't pay for sales teams or offices. The design and SEO work are the same.</p></details>
+      <details style="border-bottom: 1px solid #E6E8EC; padding: 20px 0"><summary style="font-weight: 600; font-size: 17px">Do I have to pay every month?</summary><p style="color: #5B6270; margin: 10px 0 0">The build is one-time. Monthly care is optional but recommended. Domain and hosting renew yearly, paid by you.</p></details>
+      <details style="border-bottom: 1px solid #E6E8EC; padding: 20px 0"><summary style="font-weight: 600; font-size: 17px">What do I need to give you?</summary><p style="color: #5B6270; margin: 10px 0 0">Your logo, photos, services or products with prices, address and timings. No good photos yet? I'll tell you what to shoot on your phone.</p></details>
+    </section>
+
+    <!-- FINAL -->
+    <section style="padding: 130px 0 0">
+      <div style="background: #0A0A0A; color: #fff; border-radius: 28px; padding: 64px 44px; text-align: center">
+        <h2 style="font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: clamp(36px, 5.4vw, 64px); letter-spacing: -0.045em; line-height: 1.02; margin: 0 auto; max-width: 760px">Let's start with your free demo</h2>
+        <p style="color: #B8BCC6; margin: 18px auto 0; max-width: 520px">Send your business name, area and what you offer. I'll reply with a plan, a fixed price and your free demo.</p>
+        <div style="display: flex; gap: 10px; justify-content: center; margin-top: 30px; flex-wrap: wrap">
+          <a href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." style="background: #fff; color: #0A0A0A; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 999px">WhatsApp +91 87784 81650</a>
+          <a href="mailto:daksheshbabu@gmail.com?subject=Free%20demo%20website" style="border: 1.5px solid #fff; color: #fff; text-decoration: none; font-weight: 500; padding: 14px 26px; border-radius: 999px">Email me</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="block" id="faq" aria-labelledby="faq-title">
-    <div class="center-head"><h2 id="faq-title">Questions owners ask</h2></div>
-    <div class="faq">
-      <details><summary>Is the demo really free?</summary><p>Yes. I design a demo of your website before you pay anything. If you like it, we agree the price and you pay 50% to start. If it's not for you, you don't pay and there's no obligation.</p></details>
-      <details><summary>How soon will my business show up on Google?</summary><p>A new website usually takes around three months to be indexed and start ranking well. JP Fitness started getting new members within 75 days of its new site. That's why monthly care only starts after launch.</p></details>
-      <details><summary>Why are your prices lower than agencies?</summary><p>You work with me directly, so you're not paying for sales teams or office overheads. The design and SEO work are the same, and the results above are from real local businesses.</p></details>
-      <details><summary>Do I have to pay every month?</summary><p>The build is a one-time price. Monthly care is optional but recommended: it keeps the site updated, backed up, secure and improving on Google. Domain and hosting renew yearly and are paid directly by you.</p></details>
-      <details><summary>Can I add products or change prices myself?</summary><p>Yes. Online stores come with a training session so you can add products, change prices and manage orders yourself. For business websites, send changes on WhatsApp and I'll make them without hurting your Google ranking.</p></details>
-      <details><summary>What do I need to give you?</summary><p>Your logo, photos of your work or shop, your services or products with prices, and your address and timings. If you don't have good photos yet, I'll tell you exactly what to shoot on your phone.</p></details>
-      <details><summary>How do I pay?</summary><p>Nothing for the demo. Then 50% by UPI or bank transfer to start the full build, and the other 50% when the site goes live.</p></details>
-    </div>
-  </section>
-
-  <section class="final" aria-labelledby="final-title">
-    <div>
-      <h2 id="final-title">Let's start with your free demo.</h2>
-      <p>Send me your business name, your area and what you offer. I'll reply with a plan, a fixed price and a free demo of your website.</p>
-    </div>
-    <div class="ct">
-      <a class="pill-btn pb-white" href="https://wa.me/918778481650?text=Hi%20Dakshesh%2C%20I%27d%20like%20a%20free%20demo%20website%20for%20my%20business." target="_blank" rel="noopener"><span><span class="wa-dot" aria-hidden="true"></span>&nbsp; WhatsApp +91 87784 81650</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <a class="pill-btn pb-ghost" href="tel:+918778481650"><span>Call me</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <a class="pill-btn pb-ghost" href="mailto:daksheshbabu@gmail.com?subject=Free%20demo%20website"><span>daksheshbabu@gmail.com</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-    </div>
-  </section>
-</div>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 Dakshesh B · Coimbatore &amp; Bangalore</span>
-    <span><a href="https://dakshesh.co.in" target="_blank" rel="noopener">Portfolio</a><a href="https://in.linkedin.com/in/daksheshb" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/dakshu007" target="_blank" rel="noopener">GitHub</a></span>
+    <footer style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 36px 0 48px; font-size: 13px; color: #5B6270">
+      <span>© 2026 Dakshesh B · Coimbatore &amp; Bangalore</span>
+      <span style="display: flex; gap: 18px"><a href="https://dakshesh.co.in" style="color: #5B6270">Portfolio</a><a href="https://in.linkedin.com/in/daksheshb" style="color: #5B6270">LinkedIn</a><a href="https://github.com/dakshu007" style="color: #5B6270">GitHub</a></span>
+    </footer>
   </div>
-</footer>
-
+</div>
 <script>
 (function(){
   var tabs=[document.getElementById('tab-site'),document.getElementById('tab-store')];
